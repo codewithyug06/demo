@@ -1,0 +1,44 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# build outputs
+/.next/
+/out/
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# local environment and secrets
+.env
+.env.*
+!.env.example
+
+# editor and OS metadata
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# deployment
+.vercel
+
+# local-only archives and stray workspaces
+/Frontend/
+
+# local planning docs
+*.docx
+priorix_plan_final.md
+
+# certificates and keys
+*.pem
